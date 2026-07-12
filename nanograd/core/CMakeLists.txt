@@ -1,0 +1,14 @@
+nanograd_add_library(
+    TARGET_NAME
+        core
+    EXPORT_NAME
+        Core
+    HEADERS
+        include/core/arithmetic.h
+        include/core/default_tape.h
+        include/core/scalar.h
+        include/core/tape.h
+        include/core/value.h
+    INTERFACE_LIBS
+        Eigen3::Eigen
+)

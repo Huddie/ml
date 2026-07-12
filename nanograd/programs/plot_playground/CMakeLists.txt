@@ -1,0 +1,9 @@
+nanograd_add_executable(
+    TARGET_NAME
+        plot_playground
+    SOURCES
+        main.cpp
+    PRIVATE_LIBS
+        core
+        Matplot++::matplot
+)

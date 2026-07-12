@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# uv
+# (uv.lock is intentionally tracked)
+
+# nanograd (C++)
+nanograd/build/
+nanograd/**/build/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Local Claude Code settings
+.claude/settings.local.json

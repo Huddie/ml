@@ -1,0 +1,9 @@
+nanograd_add_executable(
+    TARGET_NAME
+        nn_playground
+    SOURCES
+        main.cpp
+    PRIVATE_LIBS
+        core
+        nn
+)

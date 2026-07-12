@@ -1,0 +1,14 @@
+nanograd_add_library(
+    TARGET_NAME
+        nn
+    EXPORT_NAME
+        NN
+    HEADERS
+        include/nn/activation.h
+        include/nn/layer.h
+        include/nn/linear.h
+        include/nn/module.h
+        include/nn/sequential.h
+    INTERFACE_LIBS
+        core
+)
